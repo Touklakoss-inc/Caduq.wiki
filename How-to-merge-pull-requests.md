@@ -1,1 +1,1 @@
-# How to merge pull requests
+# What type of merge do we use ?
